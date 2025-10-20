@@ -31,6 +31,7 @@ class RoleController extends Controller
             'message' => "Got role successfully.",
             'data' => $role,
         ]);
+        // hello 
     }
 
     public function update(Request $req, $id){
