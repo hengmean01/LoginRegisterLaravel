@@ -7,6 +7,8 @@ use Illuminate\Database\Eloquent\Model;
 class UserProfile extends Model
 {
     public $timestamps = false;
+    protected $table = 'user_profiles';
+    protected $primaryKey = 'user_id';
     protected $fillable = [
         'first_name',
         'last_name',
